@@ -1,0 +1,254 @@
+
+/* CSS Variables */
+:root {
+    --ink: #20243a;
+    --muted: #68708a;
+    --purple: #6654d9;
+    --lav: #f0edff;
+    --mint: #dff6ed;
+    --paper: #fbfaff;
+    --line: #e8e5f3;
+}
+
+/* Reset & Body */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Inter, system-ui, -apple-system, Segoe UI, sans-serif;
+    line-height: 1.55;
+}
+
+/* Header */
+header {
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+}
+
+.brand {
+    font-size: 1.3rem;
+    font-weight: 850;
+    letter-spacing: -.04em;
+    color: var(--purple);
+}
+
+.brand span {
+    color: #25283d;
+}
+
+.pill {
+    font-size: .8rem;
+    color: var(--purple);
+    background: var(--lav);
+    padding: 7px 12px;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+/* Main Content */
+main {
+    max-width: 760px;
+    margin: 38px auto;
+    padding: 0 18px;
+}
+
+.card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    padding: clamp(22px, 5vw, 42px);
+    box-shadow: 0 12px 35px rgba(49, 39, 100, .06);
+}
+
+/* Typography */
+.kicker {
+    color: var(--purple);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    line-height: 1.08;
+    letter-spacing: -.055em;
+    margin: 12px 0;
+}
+
+h2 {
+    font-size: 1.65rem;
+    line-height: 1.2;
+    letter-spacing: -.035em;
+    margin: 10px 0;
+}
+
+p {
+    color: var(--muted);
+}
+
+.intro {
+    font-size: 1.05rem;
+    max-width: 580px;
+}
+
+/* Buttons */
+.actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+button {
+    border: 0;
+    border-radius: 13px;
+    padding: 13px 19px;
+    font-size: .96rem;
+    font-weight: 750;
+    cursor: pointer;
+    background: var(--purple);
+    color: white;
+}
+
+button.secondary {
+    background: var(--lav);
+    color: var(--purple);
+}
+
+button:disabled {
+    opacity: .45;
+    cursor: not-allowed;
+}
+
+/* Quiz */
+.progress-wrap {
+    height: 8px;
+    background: #efedf6;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 22px 0 8px;
+}
+
+.progress {
+    height: 100%;
+    background: var(--purple);
+    width: 0;
+    transition: width .2s;
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: .85rem;
+}
+
+.question {
+    font-size: 1.3rem;
+    font-weight: 750;
+    margin: 24px 0 18px;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #fff;
+    color: var(--ink);
+    border: 1.5px solid var(--line);
+    padding: 15px 16px;
+    margin: 10px 0;
+    border-radius: 14px;
+    font-weight: 600;
+}
+
+.option.selected {
+    border-color: var(--purple);
+    background: var(--lav);
+    color: #4536ad;
+}
+
+/* Form */
+.field {
+    display: block;
+    margin: 17px 0 6px;
+    font-weight: 700;
+}
+
+.input {
+    width: 100%;
+    padding: 14px;
+    border: 1.5px solid var(--line);
+    border-radius: 12px;
+    font: inherit;
+    background: #fff;
+}
+
+/* Notes & Results */
+.note {
+    font-size: .85rem;
+    background: #f7f5ff;
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-top: 18px;
+}
+
+.result-icon {
+    width: 66px;
+    height: 66px;
+    border-radius: 20px;
+    background: var(--mint);
+    display: grid;
+    place-items: center;
+    font-size: 2rem;
+    margin: 18px 0;
+}
+
+.tip {
+    padding: 14px 16px;
+    background: #f7f5ff;
+    border-radius: 13px;
+    margin: 10px 0;
+    color: #45435c;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 24px;
+    color: #9296a8;
+    font-size: .82rem;
+}
+
+/* Utility */
+.hidden {
+    display: none !important;
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+
+    .card {
+        border-radius: 19px;
+    }
+
+    .actions button {
+        width: 100%;
+    }
+}
